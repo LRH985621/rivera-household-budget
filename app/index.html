@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rivera Household Budget — Plan the month, keep the money</title>
+<meta name="description" content="A household budget planner for the Rivera family: track income and spending, set category budgets, and see monthly reports. All data stays in your browser.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">◐</span>
+      <span class="brand-text">
+        <strong id="brand-name">Rivera Household</strong>
+        <small>Family budget planner</small>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#/" data-route="dashboard">Dashboard</a>
+      <a href="#/transactions" data-route="transactions">Transactions</a>
+      <a href="#/budgets" data-route="budgets">Budgets</a>
+      <a href="#/reports" data-route="reports">Reports</a>
+      <a href="#/settings" data-route="settings">Settings</a>
+    </nav>
+    <label class="month-picker">
+      <span>Month</span>
+      <select id="month-select" aria-label="Choose month"></select>
+    </label>
+  </div>
+</header>
+
+<main id="view" class="view" aria-live="polite"></main>
+
+<footer class="footer">
+  <p>All figures are the Rivera family’s own demo budget. Data is saved only in this
+  browser’s local storage — nothing is sent anywhere.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
